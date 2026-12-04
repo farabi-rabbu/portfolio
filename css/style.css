@@ -662,10 +662,14 @@ body.active .blog-section .btn {
 }
 
 .about .content p {
-  font-size: 2rem;
+  font-size: 1.8rem;
   color: var(--light-color);
   padding: 0.5rem 0;
   line-height: 1.8;
+}
+
+.about .content p.info {
+  font-size: 1.8rem;
 }
 
 /* About section with visual */
@@ -1298,10 +1302,20 @@ body.active .blog-section .btn {
 }
 
 .about .row .content p {
-  font-size: 2rem;
+  font-size: 1.8rem;
   color: var(--light-color);
   line-height: 1.8;
   padding: 1rem 0;
+}
+
+.about .row .content p.info {
+  font-size: 1.8rem;
+}
+
+.about .info {
+  font-size: 1.8rem;
+  color: var(--light-color);
+  line-height: 1.8;
 }
 
 .about .row:nth-child(3) {
